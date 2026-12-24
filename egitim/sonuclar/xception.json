@@ -1,0 +1,56 @@
+{
+  "model": "xception",
+  "egitim_gorseli": 7200,
+  "dogrulama_gorseli": 800,
+  "test_gorseli": 1750,
+  "dogruluk": 0.8594285714285714,
+  "f1": 0.8681672025723473,
+  "auc": 0.9456855510204082,
+  "karisiklik_matrisi": [
+    [
+      694,
+      181
+    ],
+    [
+      65,
+      810
+    ]
+  ],
+  "uretici_bazinda_dogruluk": {
+    "Real": 0.7931428571428571,
+    "ADM": 0.84,
+    "BigGAN": 1.0,
+    "GLIDE": 0.976,
+    "Midjourney": 0.912,
+    "SD15": 0.936,
+    "VQDM": 0.912,
+    "Wukong": 0.904
+  },
+  "gecmis": [
+    {
+      "epoch": 1,
+      "kayip": 0.5614485020107693,
+      "dogrulama_auc": 0.9360870463984365
+    },
+    {
+      "epoch": 2,
+      "kayip": 0.28706950167814893,
+      "dogrulama_auc": 0.9679370329305496
+    },
+    {
+      "epoch": 3,
+      "kayip": 0.15708875624669924,
+      "dogrulama_auc": 0.9686887289446815
+    },
+    {
+      "epoch": 4,
+      "kayip": 0.07105714944708678,
+      "dogrulama_auc": 0.9778280996498347
+    },
+    {
+      "epoch": 5,
+      "kayip": 0.032870650955786306,
+      "dogrulama_auc": 0.978905530603424
+    }
+  ]
+}

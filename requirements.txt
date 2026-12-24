@@ -14,3 +14,4 @@ pyarrow
 pytest
 pytest-cov
 selenium
+python-docx
