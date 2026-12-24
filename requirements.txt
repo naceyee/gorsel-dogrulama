@@ -1,0 +1,16 @@
+# Ekran kartı desteği için önce:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+torch
+torchvision
+# OpenCV 5 ana pakette AKAZE içermediği için 4.x kullanılır.
+opencv-python>=4.10,<5
+streamlit
+ultralytics
+timm
+transformers
+pillow
+scikit-learn
+pyarrow
+pytest
+pytest-cov
+selenium

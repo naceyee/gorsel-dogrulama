@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+coverage.xml
+.scannerwork/
+.env
+.streamlit/secrets.toml
+
+# Kişisel fotoğraflar, ders materyalleri, veri setleri ve model ağırlıkları yüklenmez
+ornekler/
+*.pdf
+/*.doc
+/*.docx
+/*.pptx
+veri_seti/
+modeller/
+*.pt
+*.pth
