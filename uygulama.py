@@ -21,7 +21,8 @@ def kopya_sekmesi(gorsel):
     sol.metric("Anahtar nokta", sonuc.anahtar_nokta)
     sag.metric("Tutarlı eşleşme", sonuc.tutarli_eslesme)
     st.image(sonuc.isaretli_gorsel)
-    st.caption("Tuğla, karo gibi tekrar eden desenler yanlış uyarı verebilir.")
+    st.caption("Tuğla, karo gibi tekrar eden desenler ve aynı yazı tipindeki harfler yanlış uyarı "
+               "verebilir. Çizgilerin neyin üzerinde olduğuna bakın.")
 
 
 def model_sekmesi(gorsel):

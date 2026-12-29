@@ -177,7 +177,8 @@ def std_uret(sonuclar, modeller):
         "Veri setinde gerçek ve üretilmiş görsellerin dosya biçimleri farklıdır. Etkisini azaltmak "
         "için hepsi aynı boyuta ve JPEG biçimine getirilmiştir; etki tamamen kalkmamış olabilir.",
         "Yapay zekâ etiketi silinebilir; etiket bulunmaması görselin gerçek olduğunu göstermez.",
-        "Tekrar eden desenler kopyala-taşı analizinde yanlış uyarı verebilir.",
+        "Tekrar eden desenler ve aynı yazı tipindeki harfler kopyala-taşı analizinde yanlış "
+        "uyarı verebilir.",
         "Kısmen görünen kişiler sayılmayabilir.",
         "Yaş tahmini aralık olarak verilir; doğruluğu bu projede ayrıca ölçülmemiştir."])
     belge.add_heading("8. Kod Kalitesi", 1)
